@@ -1,0 +1,19 @@
+# ----------------------------
+# ML (CPU-only, Railway safe)
+# ----------------------------
+torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu
+torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cpu
+timm==1.0.20
+
+# ----------------------------
+# API Server
+# ----------------------------
+fastapi==0.115.4
+uvicorn[standard]==0.30.6
+gunicorn==21.2.0
+python-multipart==0.0.9
+
+# ----------------------------
+# Imaging
+# ----------------------------
+pillow==10.4.0
